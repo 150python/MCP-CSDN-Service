@@ -1,8 +1,7 @@
 csdn:
   api:
     categories: Java场景面试宝典
-    cookie: ${CSDN_API_COOKIE:uuid_tt_dd=10_19089772550-1798164230541-245248; dc_session_id=10_1798164230541.147050; fid=20_34771164967-1798164310672-439800; c_page_id=default; hide_login=1; dc_sid=815f69c950f53e0e34e05126c14b6388; c_pref=default; c_ref=default; c_first_ref=default; c_segment=0; Hm_lvt_6bcd52f51e9b3dce32bec4a3997715ac=1798164312,1798164843,1798165057; HMACCOUNT=F0C4DF8CEDF4C34A; creative_btn_mp=3; SESSION=1652a974-f64d-4c62-8f05-fbe586fcf201; UserName=qq_63092029; UserInfo=968c6fa3ce954610a66e4f5bdd9547b5; UserToken=968c6fa3ce954610a66e4f5bdd9547b5; UserNick=%E5%90%91%E5%A4%95%E9%98%B3Salute; AU=64E; UN=qq_63092029; BT=1798165018924; p_uid=U010000; csdn_newcert_qq_63092029=1; vip_auto_popup=1; c_first_page=https%3A//mp.csdn.net/mp_blog/creation/success/172993410; c_dsid=11_1798165155303.955768; Hm_lpvt_6bcd52f51e9b3dce32bec4a3997715ac=1798165156; dc_tos=tqkx43; log_Id_pv=6; log_Id_view=107}
-
+    cookie: uuid_tt_dd=10_19089772550-1798164230541-245248; dc_session_id=10_1798164230541.147050; fid=20_34771164967-1798164310672-439800; c_page_id=default; hide_login=1; dc_sid=815f69c950f53e0e34e05126c14b6388; c_pref=default; c_ref=default; c_first_ref=default; c_segment=0; Hm_lvt_6bcd52f51e9b3dce32bec4a3997715ac=1798164312,1798164843,1798165057; HMACCOUNT=F0C4DF8CEDF4C34A; creative_btn_mp=3; SESSION=1652a974-f64d-4c62-8f05-fbe586fcf201; UserName=qq_63092029; UserInfo=968c6fa3ce954610a66e4f5bdd9547b5; UserToken=968c6fa3ce954610a66e4f5bdd9547b5; UserNick=%E5%90%91%E5%A4%95%E9%98%B3Salute; AU=64E; UN=qq_63092029; BT=1798165018924; p_uid=U010000; csdn_newcert_qq_63092029=1; vip_auto_popup=1; c_first_page=https%3A//mp.csdn.net/mp_blog/creation/success/172993410; c_dsid=11_1798165155303.955768; Hm_lpvt_6bcd52f51e9b3dce32bec4a3997715ac=1798165156; dc_tos=tqkx43; log_Id_pv=6; log_Id_view=107
 
 spring:
   application:
@@ -16,15 +15,20 @@ spring:
 
   main:
     banner-mode: off
-    web-application-type: none
+# stdio 模式打开，sse 模式，注释掉。
+#    web-application-type: none
+
 
 logging:
-  pattern:
-    console:
+  # stdio 模式打开，sse 模式，注释掉。
+  #  pattern:
+  #    console:
   file:
     name: data/log/${spring.application.name}.log
 
+
 server:
+  port: 8081
   servlet:
     encoding:
       charset: UTF-8
